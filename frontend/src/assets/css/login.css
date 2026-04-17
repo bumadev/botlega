@@ -1,0 +1,176 @@
+/* ---- Página ---- */
+.login-page {
+    background: linear-gradient(135deg, #f0f4ff 0%, #e8eaf6 50%, #f0f0f0 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ---- Formas decorativas de fondo ---- */
+.login-bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.25;
+    pointer-events: none;
+}
+
+.login-bg-shape--1 {
+    width: 420px;
+    height: 420px;
+    background: #090979;
+    top: -100px;
+    left: -120px;
+}
+
+.login-bg-shape--2 {
+    width: 320px;
+    height: 320px;
+    background: #4f46e5;
+    bottom: -80px;
+    right: -80px;
+}
+
+/* ---- Card ---- */
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 20px !important;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    z-index: 1;
+    box-shadow: 0 20px 60px rgba(9, 9, 121, 0.12) !important;
+}
+
+/* ---- Logo ---- */
+.login-logo-wrap {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #090979 0%, #4f46e5 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-logo-icon {
+    font-size: 1.8rem;
+    color: #ffffff;
+}
+
+/* ---- Inputs ---- */
+.login-input-group .login-input-icon {
+    background: #f5f7ff;
+    border: 1.5px solid #e2e8f0;
+    border-right: none;
+    color: #090979;
+    transition: border-color 0.2s;
+}
+
+.login-input-group .login-input {
+    border: 1.5px solid #e2e8f0;
+    border-left: none;
+    background: #f5f7ff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-input-group:focus-within .login-input-icon,
+.login-input-group:focus-within .login-input {
+    border-color: #090979;
+    box-shadow: none;
+}
+
+.login-input:focus {
+    background: #f5f7ff;
+    outline: none;
+    box-shadow: none;
+}
+
+.login-eye-btn {
+    border-left: none !important;
+    border-right: 1.5px solid #e2e8f0 !important;
+    cursor: pointer;
+}
+
+.login-input-group:focus-within .login-eye-btn {
+    border-color: #090979 !important;
+}
+
+/* ---- Checkbox ---- */
+.login-check:checked {
+    background-color: #090979;
+    border-color: #090979;
+}
+
+.login-check:focus {
+    box-shadow: 0 0 0 0.2rem rgba(9, 9, 121, 0.2);
+}
+
+/* ---- Link ---- */
+.login-link {
+    color: #090979;
+    text-decoration: none;
+    transition: opacity 0.2s;
+}
+
+.login-link:hover {
+    opacity: 0.75;
+    color: #090979;
+}
+
+/* ---- Botón principal ---- */
+.login-btn-primary {
+    background: linear-gradient(135deg, #090979 0%, #4f46e5 100%);
+    border: none;
+    color: #fff;
+    border-radius: 12px;
+    padding: 0.65rem 1rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 18px rgba(9, 9, 121, 0.3);
+}
+
+.login-btn-primary:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 24px rgba(9, 9, 121, 0.4);
+    color: #fff;
+}
+
+.login-btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.login-btn-primary:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+/* ---- Divisor ---- */
+.login-divider-line {
+    flex: 1;
+    height: 1px;
+    background: #e2e8f0;
+}
+
+/* ---- Botón Google ---- */
+.login-btn-google {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 0.65rem 1rem;
+    font-weight: 600;
+    color: #374151;
+    transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.login-btn-google:hover {
+    background: #f8f9fa;
+    border-color: #c7cdd6;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    color: #374151;
+}
+
+.login-google-icon {
+    color: #ea4335;
+}

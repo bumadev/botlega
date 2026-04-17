@@ -1,0 +1,10 @@
+// Importa las funciones y variables de Bootstrap
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+
+// Personaliza las variables de Bootstrap antes de importar los estilos
+$primary: #ff5733; // Cambia el color primario
+$body-bg: #f8f9fa;
+
+// Importa los estilos completos de Bootstrap
+@import "bootstrap/scss/bootstrap";
